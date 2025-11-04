@@ -1,0 +1,5 @@
+2024-03-22 00:10:30.961 [info] Nivel de registro: Info
+2024-03-22 00:10:30.961 [info] La validación encontró GIT en: “git“
+2024-03-22 00:10:31.048 [info] Usando GIT “2.25.1” desde “git”
+2024-03-22 00:13:38.032 [info] > git rev-parse --show-toplevel [4ms]
+2024-03-22 00:13:38.032 [info] fatal: not a git repository (or any of the parent directories): .git

@@ -1,0 +1,72 @@
+2024-03-21 22:35:50.629 [info] Name: Pylint
+2024-03-21 22:35:50.629 [info] Module: pylint
+2024-03-21 22:35:50.629 [info] Python extension loading
+2024-03-21 22:35:50.629 [info] Waiting for interpreter from Python extension.
+2024-03-21 22:35:50.746 [info] No interpreter found from setting pylint.interpreter
+2024-03-21 22:35:50.746 [info] Getting interpreter from ms-python.python extension for workspace /home/devasc
+2024-03-21 22:35:50.747 [info] Python extension loaded
+2024-03-21 22:35:50.748 [info] Interpreter from ms-python.python extension for /home/devasc: /bin/python3
+2024-03-21 22:35:50.796 [info] Server run command: /bin/python3 /home/devasc/.vscode/extensions/ms-python.pylint-2023.10.1/bundled/tool/lsp_server.py
+2024-03-21 22:35:50.797 [info] Server: Start requested.
+2024-03-21 22:35:51.807 [info] CWD Server: /home/devasc
+2024-03-21 22:35:51.807 [info] Settings used to run Server:
+[]
+
+2024-03-21 22:35:51.807 [info] Global settings:
+{
+    "cwd": "${workspaceFolder}",
+    "workspace": "/home/devasc",
+    "args": [],
+    "severity": {
+        "convention": "Information",
+        "error": "Error",
+        "fatal": "Error",
+        "refactor": "Hint",
+        "warning": "Warning",
+        "info": "Information"
+    },
+    "path": [],
+    "ignorePatterns": [],
+    "interpreter": [],
+    "importStrategy": "useBundled",
+    "showNotifications": "off",
+    "extraPaths": []
+}
+
+2024-03-21 22:35:51.807 [info] sys.path used to run Server:
+   /home/devasc
+   /home/devasc/.vscode/extensions/ms-python.pylint-2023.10.1/bundled/libs
+   /home/devasc/.vscode/extensions/ms-python.pylint-2023.10.1/bundled/tool
+   /usr/lib/python38.zip
+   /usr/lib/python3.8
+   /usr/lib/python3.8/lib-dynload
+   /home/devasc/.local/lib/python3.8/site-packages
+   /usr/local/lib/python3.8/dist-packages
+   /usr/lib/python3/dist-packages
+2024-03-21 22:35:51.809 [info] /bin/python3 -m pylint --version
+2024-03-21 22:35:51.809 [info] CWD Linter: /home/devasc
+2024-03-21 22:35:52.455 [info] 
+pylint 3.0.2
+astroid 3.0.1
+Python 3.8.10 (default, Nov 22 2023, 10:22:35) 
+[GCC 9.4.0]
+
+
+2024-03-21 22:35:52.455 [info] Version info for linter running for /home/devasc:
+pylint 3.0.2
+astroid 3.0.1
+Python 3.8.10 (default, Nov 22 2023, 10:22:35) 
+[GCC 9.4.0]
+
+2024-03-21 22:35:52.455 [info] SUPPORTED pylint>=2.12.2
+FOUND pylint==3.0.2
+
+2024-03-21 22:35:52.464 [info] [Trace - 10:35:52 PM] Received notification 'window/logMessage'.
+2024-03-21 22:35:52.464 [info] /bin/python3 -m pylint --reports=n --output-format=json --clear-cache-post-run=y --from-stdin Untitled-1
+2024-03-21 22:35:52.464 [info] [Trace - 10:35:52 PM] Received notification 'window/logMessage'.
+2024-03-21 22:35:52.464 [info] CWD Linter: /home/devasc
+2024-03-21 22:35:53.421 [info] [Trace - 10:35:53 PM] Received notification 'window/logMessage'.
+2024-03-21 22:35:53.421 [info] untitled:Untitled-1 :
+[]
+
+2024-03-21 22:35:53.421 [info] [Trace - 10:35:53 PM] Received notification 'textDocument/publishDiagnostics'.

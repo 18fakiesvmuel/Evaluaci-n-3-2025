@@ -1,0 +1,27 @@
+2024-03-21 22:34:06.034 [error] [uncaught exception in sharedProcess]: Event not found: onDidChange: CodeExpectedError: Event not found: onDidChange
+    at Object.listen (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:45:4960)
+    at E.t (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:44:251)
+    at E.q (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:43:4371)
+    at y.value (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:43:3602)
+    at d.y (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:38:1902)
+    at d.z (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:38:1972)
+    at d.fire (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:38:2188)
+    at MessagePortMain.fe (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:36:30382)
+    at MessagePortMain.emit (node:events:514:28)
+    at Object.emit (node:electron/js2c/utility_init:2:2285)
+2024-03-21 22:34:07.633 [info] Deleted uninstalled extension from disk ms-python.python /home/devasc/.vscode/extensions/ms-python.python-2020.6.88468
+2024-03-21 22:34:21.771 [info] Getting Manifest... esbenp.prettier-vscode
+2024-03-21 22:34:21.786 [info] Installing extension: esbenp.prettier-vscode
+2024-03-21 22:34:30.919 [info] Extension signature is verified: esbenp.prettier-vscode
+2024-03-21 22:34:31.606 [info] Extracted extension to file:///home/devasc/.vscode/extensions/esbenp.prettier-vscode-10.4.0: esbenp.prettier-vscode
+2024-03-21 22:34:31.616 [info] Renamed to /home/devasc/.vscode/extensions/esbenp.prettier-vscode-10.4.0
+2024-03-21 22:34:31.627 [info] Extracting extension completed. esbenp.prettier-vscode
+2024-03-21 22:34:31.651 [info] Extension installed successfully: esbenp.prettier-vscode
+2024-03-21 22:34:31.661 [info] Marked extension as uninstalled esbenp.prettier-vscode-10.1.0
+2024-03-21 22:34:31.722 [error] [uncaught exception in sharedProcess]: Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp': EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp'
+    at r.create (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:51:30083)
+    at a (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:51:30198)
+    at i.fb (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:56:36634)
+    at i.stat (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:56:29080)
+    at async v.stat (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:56:16226)
+    at async X.sb (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:102:107729)

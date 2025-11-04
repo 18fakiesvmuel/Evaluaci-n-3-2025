@@ -1,0 +1,51 @@
+2024-03-22 00:10:28.877 [error] [uncaught exception in sharedProcess]: Event not found: onDidChange: CodeExpectedError: Event not found: onDidChange
+    at Object.listen (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:45:4960)
+    at E.t (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:44:251)
+    at E.q (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:43:4371)
+    at y.value (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:43:3602)
+    at d.y (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:38:1902)
+    at d.z (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:38:1972)
+    at d.fire (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:38:2188)
+    at MessagePortMain.fe (/snap/code/155/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:36:30382)
+    at MessagePortMain.emit (node:events:514:28)
+    at Object.emit (node:electron/js2c/utility_init:2:2285)
+2024-03-22 00:10:29.204 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.capabilities.untrustedWorkspaces.description.
+2024-03-22 00:10:29.204 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.title.
+2024-03-22 00:10:29.204 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.disableLanguagesDeprecation.
+2024-03-22 00:10:29.204 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.disableLanguages.
+2024-03-22 00:10:29.204 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.documentSelectors.
+2024-03-22 00:10:29.225 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.enable.
+2024-03-22 00:10:29.232 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.requireConfig.
+2024-03-22 00:10:29.234 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.resolveGlobalModules.
+2024-03-22 00:10:29.252 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.withNodeModules.
+2024-03-22 00:10:29.280 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.packageManagerDeprecation.
+2024-03-22 00:10:29.280 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.packageManager.
+2024-03-22 00:10:29.284 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.useEditorConfig.
+2024-03-22 00:10:29.285 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.ignorePath.
+2024-03-22 00:10:29.285 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.prettierPath.
+2024-03-22 00:10:29.285 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.configPath.
+2024-03-22 00:10:29.285 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.enableDebugLogs.
+2024-03-22 00:10:29.285 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.printWidth.
+2024-03-22 00:10:29.285 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.tabWidth.
+2024-03-22 00:10:29.285 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.singleQuote.
+2024-03-22 00:10:29.291 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.trailingComma.
+2024-03-22 00:10:29.300 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.bracketSpacing.
+2024-03-22 00:10:29.300 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.singleAttributePerLine.
+2024-03-22 00:10:29.301 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.bracketSameLine.
+2024-03-22 00:10:29.301 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.jsxBracketSameLine.
+2024-03-22 00:10:29.301 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.jsxBracketSameLineDeprecation.
+2024-03-22 00:10:29.301 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.semi.
+2024-03-22 00:10:29.301 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.requirePragma.
+2024-03-22 00:10:29.301 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.insertPragma.
+2024-03-22 00:10:29.302 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.useTabs.
+2024-03-22 00:10:29.302 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.proseWrap.
+2024-03-22 00:10:29.302 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.arrowParens.
+2024-03-22 00:10:29.302 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.jsxSingleQuote.
+2024-03-22 00:10:29.302 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.htmlWhitespaceSensitivity.
+2024-03-22 00:10:29.302 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.vueIndentScriptAndStyle.
+2024-03-22 00:10:29.303 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.endOfLine.
+2024-03-22 00:10:29.316 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.quoteProps.
+2024-03-22 00:10:29.319 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.config.embeddedLanguageFormatting.
+2024-03-22 00:10:29.322 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.command.createConfigFile.title.
+2024-03-22 00:10:29.323 [warning] [prettier-vscode]: No se encontró un mensaje para la clave ext.command.forceFormatDocument.title.
+2024-03-22 00:10:29.406 [info] Deleted uninstalled extension from disk esbenp.prettier-vscode /home/devasc/.vscode/extensions/esbenp.prettier-vscode-10.1.0

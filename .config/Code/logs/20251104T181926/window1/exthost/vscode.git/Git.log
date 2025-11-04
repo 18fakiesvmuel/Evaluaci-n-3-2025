@@ -1,0 +1,17 @@
+2025-11-04 18:19:29.847 [info] Nivel de registro: Info
+2025-11-04 18:19:29.847 [info] La validación encontró GIT en: “git“
+2025-11-04 18:19:29.847 [info] Usando GIT “2.25.1” desde “git”
+2025-11-04 18:19:29.847 [info] > git rev-parse --show-toplevel [6ms]
+2025-11-04 18:19:29.847 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-04 18:19:30.913 [info] > git rev-parse --show-toplevel [1ms]
+2025-11-04 18:19:30.914 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-04 18:19:56.079 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-04 18:19:56.079 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-04 18:20:08.192 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-04 18:20:08.192 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-04 18:20:31.068 [info] > git rev-parse --show-toplevel [1ms]
+2025-11-04 18:20:31.068 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-04 18:21:21.981 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-04 18:21:21.981 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-11-04 18:22:24.491 [info] > git rev-parse --show-toplevel [1ms]
+2025-11-04 18:22:24.491 [info] fatal: not a git repository (or any of the parent directories): .git

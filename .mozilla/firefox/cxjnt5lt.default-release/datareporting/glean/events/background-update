@@ -1,0 +1,10 @@
+{"timestamp":7328173,"category":"nimbus_events","name":"enrollment","extra":{"branch":"control","experiment":"add-an-image-to-pdf-with-alt-text-rollout","experiment_type":"rollout"}}
+{"timestamp":7328203,"category":"nimbus_events","name":"enrollment","extra":{"experiment_type":"rollout","experiment":"csv-import-release-rollout","branch":"enable-csv-import"}}
+{"timestamp":7328207,"category":"nimbus_events","name":"enrollment","extra":{"branch":"rollout","experiment":"ech-roll-out","experiment_type":"rollout"}}
+{"timestamp":7328218,"category":"nimbus_events","name":"enrollment","extra":{"branch":"treatment-a","experiment_type":"rollout","experiment":"mozillaaccounts-toolbar-button-default-visibility-existing-user"}}
+{"timestamp":7328248,"category":"nimbus_events","name":"enrollment","extra":{"experiment_type":"rollout","branch":"control","experiment":"spocs-endpoint-rollout-release"}}
+{"timestamp":7328269,"category":"nimbus_events","name":"enrollment","extra":{"experiment_type":"rollout","experiment":"upgrade-spotlight-rollout","branch":"treatment"}}
+{"timestamp":7328286,"category":"nimbus_events","name":"enrollment","extra":{"experiment":"mixed-content-level-2-roll-out-release-115","branch":"control","experiment_type":"rollout"}}
+{"timestamp":7328391,"category":"nimbus_events","name":"enrollment","extra":{"experiment_type":"nimbus","experiment":"firefox-desktop-long-term-holdback-validation-release","branch":"delivery"}}
+{"timestamp":7328408,"category":"nimbus_events","name":"enrollment","extra":{"experiment_type":"nimbus","branch":"treatment-b","experiment":"recommend-add-ons-staff-pick-relaunch"}}
+{"timestamp":7328421,"category":"nimbus_events","name":"enrollment","extra":{"branch":"rollout","experiment_type":"rollout","experiment":"phc-rollout"}}

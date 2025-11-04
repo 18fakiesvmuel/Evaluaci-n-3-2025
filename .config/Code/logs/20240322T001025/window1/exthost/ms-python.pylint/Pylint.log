@@ -1,0 +1,161 @@
+2024-03-22 00:10:30.053 [info] Name: Pylint
+2024-03-22 00:10:30.056 [info] Module: pylint
+2024-03-22 00:10:30.056 [info] Python extension loading
+2024-03-22 00:10:30.056 [info] Waiting for interpreter from Python extension.
+2024-03-22 00:10:30.056 [info] No interpreter found from setting pylint.interpreter
+2024-03-22 00:10:30.056 [info] Getting interpreter from ms-python.python extension for workspace /home/devasc
+2024-03-22 00:10:30.056 [info] Python extension loaded
+2024-03-22 00:10:30.056 [info] Interpreter from ms-python.python extension for /home/devasc: /bin/python3
+2024-03-22 00:10:30.056 [info] Server run command: /bin/python3 /home/devasc/.vscode/extensions/ms-python.pylint-2023.10.1/bundled/tool/lsp_server.py
+2024-03-22 00:10:30.056 [info] Server: Start requested.
+2024-03-22 00:10:31.552 [info] CWD Server: /home/devasc
+2024-03-22 00:10:31.554 [info] Settings used to run Server:
+[]
+
+2024-03-22 00:10:31.555 [info] Global settings:
+{
+    "cwd": "${workspaceFolder}",
+    "workspace": "/home/devasc",
+    "args": [],
+    "severity": {
+        "convention": "Information",
+        "error": "Error",
+        "fatal": "Error",
+        "refactor": "Hint",
+        "warning": "Warning",
+        "info": "Information"
+    },
+    "path": [],
+    "ignorePatterns": [],
+    "interpreter": [],
+    "importStrategy": "useBundled",
+    "showNotifications": "off",
+    "extraPaths": []
+}
+
+2024-03-22 00:10:31.557 [info] sys.path used to run Server:
+   /home/devasc
+   /home/devasc/.vscode/extensions/ms-python.pylint-2023.10.1/bundled/libs
+   /home/devasc/.vscode/extensions/ms-python.pylint-2023.10.1/bundled/tool
+   /usr/lib/python38.zip
+   /usr/lib/python3.8
+   /usr/lib/python3.8/lib-dynload
+   /home/devasc/.local/lib/python3.8/site-packages
+   /usr/local/lib/python3.8/dist-packages
+   /usr/lib/python3/dist-packages
+2024-03-22 00:10:31.569 [info] /bin/python3 -m pylint --version
+2024-03-22 00:10:31.569 [info] CWD Linter: /home/devasc
+2024-03-22 00:10:32.231 [info] 
+pylint 3.0.2
+astroid 3.0.1
+Python 3.8.10 (default, Nov 22 2023, 10:22:35) 
+[GCC 9.4.0]
+
+
+2024-03-22 00:10:32.232 [info] Version info for linter running for /home/devasc:
+pylint 3.0.2
+astroid 3.0.1
+Python 3.8.10 (default, Nov 22 2023, 10:22:35) 
+[GCC 9.4.0]
+
+2024-03-22 00:10:32.232 [info] SUPPORTED pylint>=2.12.2
+FOUND pylint==3.0.2
+
+2024-03-22 00:10:32.252 [info] [Trace - 12:10:32 AM] Received notification 'window/logMessage'.
+2024-03-22 00:10:32.252 [info] /bin/python3 -m pylint --reports=n --output-format=json --clear-cache-post-run=y --from-stdin Untitled-1
+2024-03-22 00:10:32.253 [info] [Trace - 12:10:32 AM] Received notification 'window/logMessage'.
+2024-03-22 00:10:32.253 [info] CWD Linter: /home/devasc
+2024-03-22 00:10:33.061 [info] [Trace - 12:10:33 AM] Received notification 'window/logMessage'.
+2024-03-22 00:10:33.061 [info] untitled:Untitled-1 :
+[]
+
+2024-03-22 00:10:33.063 [info] [Trace - 12:10:33 AM] Received notification 'textDocument/publishDiagnostics'.
+2024-03-22 00:10:53.289 [info] [Trace - 12:10:53 AM] Sending notification 'textDocument/didClose'.
+2024-03-22 00:10:53.294 [info] [Trace - 12:10:53 AM] Received notification 'textDocument/publishDiagnostics'.
+2024-03-22 00:12:20.551 [info] [Trace - 12:12:20 AM] Sending notification 'textDocument/didOpen'.
+2024-03-22 00:12:20.554 [info] [Trace - 12:12:20 AM] Received notification 'window/logMessage'.
+2024-03-22 00:12:20.554 [info] /bin/python3 -m pylint --reports=n --output-format=json --clear-cache-post-run=y --from-stdin Untitled-1
+2024-03-22 00:12:20.554 [info] [Trace - 12:12:20 AM] Received notification 'window/logMessage'.
+2024-03-22 00:12:20.554 [info] CWD Linter: /home/devasc
+2024-03-22 00:12:20.774 [info] [Trace - 12:12:20 AM] Received notification 'window/logMessage'.
+2024-03-22 00:12:20.774 [info] untitled:Untitled-1 :
+[]
+
+2024-03-22 00:12:20.775 [info] [Trace - 12:12:20 AM] Received notification 'textDocument/publishDiagnostics'.
+2024-03-22 00:12:28.357 [info] [Trace - 12:12:28 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:28.575 [info] [Trace - 12:12:28 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:28.815 [info] [Trace - 12:12:28 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:29.070 [info] [Trace - 12:12:29 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:29.324 [info] [Trace - 12:12:29 AM] Sending request 'textDocument/codeAction - (1)'.
+2024-03-22 00:12:29.329 [info] [Trace - 12:12:29 AM] Received response 'textDocument/codeAction - (1)' in 5ms.
+2024-03-22 00:12:29.464 [info] [Trace - 12:12:29 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:29.731 [info] [Trace - 12:12:29 AM] Sending request 'textDocument/codeAction - (2)'.
+2024-03-22 00:12:29.733 [info] [Trace - 12:12:29 AM] Received response 'textDocument/codeAction - (2)' in 2ms.
+2024-03-22 00:12:30.019 [info] [Trace - 12:12:30 AM] Sending request 'textDocument/codeAction - (3)'.
+2024-03-22 00:12:30.021 [info] [Trace - 12:12:30 AM] Received response 'textDocument/codeAction - (3)' in 2ms.
+2024-03-22 00:12:32.278 [info] [Trace - 12:12:32 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:32.532 [info] [Trace - 12:12:32 AM] Sending request 'textDocument/codeAction - (4)'.
+2024-03-22 00:12:32.534 [info] [Trace - 12:12:32 AM] Received response 'textDocument/codeAction - (4)' in 2ms.
+2024-03-22 00:12:37.005 [info] [Trace - 12:12:37 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:37.258 [info] [Trace - 12:12:37 AM] Sending request 'textDocument/codeAction - (5)'.
+2024-03-22 00:12:37.261 [info] [Trace - 12:12:37 AM] Received response 'textDocument/codeAction - (5)' in 3ms.
+2024-03-22 00:12:47.675 [info] [Trace - 12:12:47 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:47.928 [info] [Trace - 12:12:47 AM] Sending request 'textDocument/codeAction - (6)'.
+2024-03-22 00:12:47.932 [info] [Trace - 12:12:47 AM] Received response 'textDocument/codeAction - (6)' in 4ms.
+2024-03-22 00:12:47.999 [info] [Trace - 12:12:47 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:48.260 [info] [Trace - 12:12:48 AM] Sending request 'textDocument/codeAction - (7)'.
+2024-03-22 00:12:48.262 [info] [Trace - 12:12:48 AM] Received response 'textDocument/codeAction - (7)' in 2ms.
+2024-03-22 00:12:48.283 [info] [Trace - 12:12:48 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:48.442 [info] [Trace - 12:12:48 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:48.643 [info] [Trace - 12:12:48 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:48.897 [info] [Trace - 12:12:48 AM] Sending request 'textDocument/codeAction - (8)'.
+2024-03-22 00:12:48.899 [info] [Trace - 12:12:48 AM] Received response 'textDocument/codeAction - (8)' in 2ms.
+2024-03-22 00:12:48.951 [info] [Trace - 12:12:48 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:49.204 [info] [Trace - 12:12:49 AM] Sending request 'textDocument/codeAction - (9)'.
+2024-03-22 00:12:49.218 [info] [Trace - 12:12:49 AM] Received response 'textDocument/codeAction - (9)' in 14ms.
+2024-03-22 00:12:49.595 [info] [Trace - 12:12:49 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:49.848 [info] [Trace - 12:12:49 AM] Sending request 'textDocument/codeAction - (10)'.
+2024-03-22 00:12:49.850 [info] [Trace - 12:12:49 AM] Received response 'textDocument/codeAction - (10)' in 2ms.
+2024-03-22 00:12:50.127 [info] [Trace - 12:12:50 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:50.379 [info] [Trace - 12:12:50 AM] Sending request 'textDocument/codeAction - (11)'.
+2024-03-22 00:12:50.380 [info] [Trace - 12:12:50 AM] Received response 'textDocument/codeAction - (11)' in 1ms.
+2024-03-22 00:12:50.608 [info] [Trace - 12:12:50 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:50.861 [info] [Trace - 12:12:50 AM] Sending request 'textDocument/codeAction - (12)'.
+2024-03-22 00:12:50.863 [info] [Trace - 12:12:50 AM] Received response 'textDocument/codeAction - (12)' in 2ms.
+2024-03-22 00:12:51.195 [info] [Trace - 12:12:51 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:51.453 [info] [Trace - 12:12:51 AM] Sending request 'textDocument/codeAction - (13)'.
+2024-03-22 00:12:51.455 [info] [Trace - 12:12:51 AM] Received response 'textDocument/codeAction - (13)' in 2ms.
+2024-03-22 00:12:51.463 [info] [Trace - 12:12:51 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:12:51.718 [info] [Trace - 12:12:51 AM] Sending request 'textDocument/codeAction - (14)'.
+2024-03-22 00:12:51.721 [info] [Trace - 12:12:51 AM] Received response 'textDocument/codeAction - (14)' in 3ms.
+2024-03-22 00:12:54.047 [info] [Trace - 12:12:54 AM] Sending request 'textDocument/codeAction - (15)'.
+2024-03-22 00:12:54.050 [info] [Trace - 12:12:54 AM] Received response 'textDocument/codeAction - (15)' in 4ms.
+2024-03-22 00:12:55.207 [info] [Trace - 12:12:55 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:13:37.920 [info] [Trace - 12:13:37 AM] Sending notification 'textDocument/didOpen'.
+2024-03-22 00:13:37.922 [info] [Trace - 12:13:37 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:13:37.934 [info] [Trace - 12:13:37 AM] Received notification 'window/logMessage'.
+2024-03-22 00:13:37.934 [info] /bin/python3 -m pylint --reports=n --output-format=json --clear-cache-post-run=y --from-stdin /home/devasc/labs/devnet-src/python/hello-world.py
+2024-03-22 00:13:37.934 [info] [Trace - 12:13:37 AM] Received notification 'window/logMessage'.
+2024-03-22 00:13:37.934 [info] CWD Linter: /home/devasc
+2024-03-22 00:13:37.964 [info] [Trace - 12:13:37 AM] Sending notification 'textDocument/didSave'.
+2024-03-22 00:13:37.972 [info] [Trace - 12:13:37 AM] Sending notification 'textDocument/didChange'.
+2024-03-22 00:13:37.982 [info] [Trace - 12:13:37 AM] Sending notification 'textDocument/didClose'.
+2024-03-22 00:13:38.243 [info] [Trace - 12:13:38 AM] Received notification 'window/logMessage'.
+2024-03-22 00:13:38.244 [info] file:///home/devasc/labs/devnet-src/python/hello-world.py :
+[]
+
+2024-03-22 00:13:38.245 [info] [Trace - 12:13:38 AM] Received notification 'textDocument/publishDiagnostics'.
+2024-03-22 00:13:38.252 [info] [Trace - 12:13:38 AM] Received notification 'window/logMessage'.
+2024-03-22 00:13:38.252 [info] /bin/python3 -m pylint --reports=n --output-format=json --clear-cache-post-run=y --from-stdin /home/devasc/labs/devnet-src/python/hello-world.py
+2024-03-22 00:13:38.252 [info] [Trace - 12:13:38 AM] Received notification 'window/logMessage'.
+2024-03-22 00:13:38.252 [info] CWD Linter: /home/devasc
+2024-03-22 00:13:38.705 [info] [Trace - 12:13:38 AM] Received notification 'window/logMessage'.
+2024-03-22 00:13:38.705 [info] file:///home/devasc/labs/devnet-src/python/hello-world.py :
+[]
+
+2024-03-22 00:13:38.706 [info] [Trace - 12:13:38 AM] Received notification 'textDocument/publishDiagnostics'.
+2024-03-22 00:13:38.709 [info] [Trace - 12:13:38 AM] Received notification 'textDocument/publishDiagnostics'.
+2024-03-22 00:13:42.100 [info] [Trace - 12:13:42 AM] Sending request 'textDocument/codeAction - (16)'.
+2024-03-22 00:13:42.103 [info] [Trace - 12:13:42 AM] Received response 'textDocument/codeAction - (16)' in 3ms.
+2024-03-22 00:13:43.338 [info] [Trace - 12:13:43 AM] Sending request 'textDocument/codeAction - (17)'.
+2024-03-22 00:13:43.343 [info] [Trace - 12:13:43 AM] Received response 'textDocument/codeAction - (17)' in 5ms.

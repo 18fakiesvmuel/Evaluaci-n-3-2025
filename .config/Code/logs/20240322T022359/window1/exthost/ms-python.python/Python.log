@@ -1,0 +1,5 @@
+2024-03-22 02:24:04.977 [info] Telemetry is disabled
+2024-03-22 02:24:04.977 [info] Experiments are disabled, only manually opted experiments are active.
+2024-03-22 02:24:05.164 [info] Test server listening.
+2024-03-22 02:24:05.263 [info] Ruta de acceso del intérprete de Python: /bin/python3
+2024-03-22 02:24:09.367 [info] Iniciando el servidor de lenguaje Pylance.

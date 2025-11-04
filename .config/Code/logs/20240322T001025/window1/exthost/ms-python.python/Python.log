@@ -1,0 +1,6 @@
+2024-03-22 00:10:29.297 [info] Telemetry is disabled
+2024-03-22 00:10:29.297 [info] Experiments are disabled, only manually opted experiments are active.
+2024-03-22 00:10:29.297 [info] Test server listening.
+2024-03-22 00:10:29.297 [info] Ruta de acceso del intérprete de Python: /bin/python3
+2024-03-22 00:10:31.807 [info] Iniciando el servidor de lenguaje Pylance.
+2024-03-22 00:14:05.122 [info] Send text to terminal: /bin/python3 /home/devasc/labs/devnet-src/python/hello-world.py

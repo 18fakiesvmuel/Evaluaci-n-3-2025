@@ -1,0 +1,76 @@
+2024-05-14 19:49:25.569 [info] Uninstalling extension from the profile: ms-python.pylint@2023.10.1 vscode-userdata:/home/devasc/.vscode/extensions/extensions.json
+2024-05-14 19:49:25.681 [info] Marked extension as uninstalled ms-python.pylint-2023.10.1
+2024-05-14 19:49:25.722 [error] [uncaught exception in sharedProcess]: Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp': EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp'
+    at a.create (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30019)
+    at b (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30130)
+    at t.hb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:36600)
+    at t.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:29040)
+    at async $.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:16186)
+    at async J.sb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:104:109501)
+2024-05-14 19:49:25.874 [info] Successfully uninstalled extension from the profile ms-python.pylint@2023.10.1 vscode-userdata:/home/devasc/.vscode/extensions/extensions.json
+2024-05-14 19:49:30.874 [info] Getting Manifest... ms-python.vscode-pylance
+2024-05-14 19:49:30.950 [info] Installing extension: ms-python.vscode-pylance
+2024-05-14 19:49:31.919 [info] Getting Manifest... ms-python.python
+2024-05-14 19:49:32.490 [info] Getting Manifest... ms-python.python
+2024-05-14 19:49:32.529 [info] Installing extension: ms-python.python
+2024-05-14 19:49:33.782 [info] Getting Manifest... ms-python.debugpy
+2024-05-14 19:49:34.327 [info] Installing extension: ms-python.debugpy
+2024-05-14 19:49:35.506 [info] Getting Manifest... ms-python.python
+2024-05-14 19:49:36.176 [info] Waiting for already requested installing extension ms-python.python ms-python.debugpy
+2024-05-14 19:49:38.450 [info] Extension signature verification result for ms-python.debugpy: Success. Duration: 1434ms.
+2024-05-14 19:49:38.461 [info] Extension signature verification result for ms-python.vscode-pylance: Success. Duration: 2053ms.
+2024-05-14 19:49:38.473 [info] Extension signature verification result for ms-python.python: Success. Duration: 1914ms.
+2024-05-14 19:49:38.983 [info] Getting Manifest... ms-ceintl.vscode-language-pack-es
+2024-05-14 19:49:39.023 [info] Installing extension: ms-ceintl.vscode-language-pack-es
+2024-05-14 19:49:41.086 [info] Extension signature verification result for ms-ceintl.vscode-language-pack-es: Success. Duration: 635ms.
+2024-05-14 19:49:42.920 [info] Extracted extension to file:///home/devasc/.vscode/extensions/ms-ceintl.vscode-language-pack-es-1.89.2024050109: ms-ceintl.vscode-language-pack-es
+2024-05-14 19:49:42.972 [info] Renamed to /home/devasc/.vscode/extensions/ms-ceintl.vscode-language-pack-es-1.89.2024050109
+2024-05-14 19:49:43.012 [info] Extracting extension completed. ms-ceintl.vscode-language-pack-es
+2024-05-14 19:49:43.083 [info] Adding language packs from the extension ms-ceintl.vscode-language-pack-es
+2024-05-14 19:49:43.228 [error] [uncaught exception in sharedProcess]: Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp': EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp'
+    at a.create (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30019)
+    at b (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30130)
+    at t.hb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:36600)
+    at t.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:29040)
+    at async $.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:16186)
+    at async J.sb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:104:109501)
+2024-05-14 19:49:43.339 [info] Marked extension as uninstalled ms-ceintl.vscode-language-pack-es-1.87.2024031309
+2024-05-14 19:49:43.469 [info] Extension installed successfully: ms-ceintl.vscode-language-pack-es
+2024-05-14 19:49:48.066 [info] Extracted extension to file:///home/devasc/.vscode/extensions/ms-python.debugpy-2024.6.0-linux-x64: ms-python.debugpy
+2024-05-14 19:49:48.102 [info] Renamed to /home/devasc/.vscode/extensions/ms-python.debugpy-2024.6.0-linux-x64
+2024-05-14 19:49:48.121 [info] Extracting extension completed. ms-python.debugpy
+2024-05-14 19:49:48.202 [info] Marked extension as uninstalled ms-python.debugpy-2024.2.0-linux-x64
+2024-05-14 19:49:48.227 [error] [uncaught exception in sharedProcess]: Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp': EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp'
+    at a.create (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30019)
+    at b (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30130)
+    at t.hb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:36600)
+    at t.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:29040)
+    at async $.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:16186)
+    at async J.sb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:104:109501)
+2024-05-14 19:49:54.425 [error] [uncaught exception in sharedProcess]: Error del sistema (ENOENT: no such file or directory, scandir '/home/devasc/.config/Code/clp/00cc47a585c5b4a726c2e91547998ad6.es'): Error: ENOENT: no such file or directory, scandir '/home/devasc/.config/Code/clp/00cc47a585c5b4a726c2e91547998ad6.es'
+2024-05-14 19:50:32.302 [info] Extracted extension to file:///home/devasc/.vscode/extensions/ms-python.python-2024.6.0: ms-python.python
+2024-05-14 19:50:32.374 [info] Renamed to /home/devasc/.vscode/extensions/ms-python.python-2024.6.0
+2024-05-14 19:50:32.428 [info] Extracting extension completed. ms-python.python
+2024-05-14 19:50:32.519 [info] Extension installed successfully: ms-python.python
+2024-05-14 19:50:32.522 [info] Finished waiting for already requested installing extension ms-python.python ms-python.debugpy
+2024-05-14 19:50:32.525 [info] Extension installed successfully: ms-python.debugpy
+2024-05-14 19:50:32.589 [error] [uncaught exception in sharedProcess]: Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp': EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp'
+    at a.create (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30019)
+    at b (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30130)
+    at t.hb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:36600)
+    at t.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:29040)
+    at async $.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:16186)
+    at async J.sb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:104:109501)
+2024-05-14 19:50:32.592 [info] Marked extension as uninstalled ms-python.python-2024.2.1
+2024-05-14 19:51:19.751 [info] Extracted extension to file:///home/devasc/.vscode/extensions/ms-python.vscode-pylance-2024.5.1: ms-python.vscode-pylance
+2024-05-14 19:51:19.768 [info] Renamed to /home/devasc/.vscode/extensions/ms-python.vscode-pylance-2024.5.1
+2024-05-14 19:51:19.786 [info] Extracting extension completed. ms-python.vscode-pylance
+2024-05-14 19:51:19.874 [info] Extension installed successfully: ms-python.vscode-pylance
+2024-05-14 19:51:19.941 [error] [uncaught exception in sharedProcess]: Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp': EntryNotFound (FileSystemError): Error: ENOENT: no such file or directory, stat '/home/devasc/.vscode/extensions/extensions.json.vsctmp'
+    at a.create (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30019)
+    at b (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:53:30130)
+    at t.hb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:36600)
+    at t.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:29040)
+    at async $.stat (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:58:16186)
+    at async J.sb (/snap/code/159/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:104:109501)
+2024-05-14 19:51:19.969 [info] Marked extension as uninstalled ms-python.vscode-pylance-2024.3.1

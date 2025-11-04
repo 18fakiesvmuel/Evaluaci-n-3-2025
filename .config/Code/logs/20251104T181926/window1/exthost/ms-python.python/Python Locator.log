@@ -1,0 +1,23 @@
+2025-11-04 18:19:28.778 [info] Starting Python Locator /home/devasc/.vscode/extensions/ms-python.python-2024.14.0-linux-x64/python-env-tools/bin/pet server
+2025-11-04 18:19:28.783 [info] Discovered env: /bin/python3
+2025-11-04 18:19:28.788 [info] Discovered env: /bin/python3.8
+2025-11-04 18:19:28.789 [info] Discovered env: /usr/bin/python3
+2025-11-04 18:19:28.791 [info] Discovered env: /usr/bin/python3.8
+2025-11-04 18:19:28.796 [info] Locator Conda took 49.008238ms
+2025-11-04 18:19:28.796 [info] Locator Homebrew took 50.812µs
+2025-11-04 18:19:28.797 [info] Locator LinuxGlobal took 59.910164ms
+2025-11-04 18:19:28.797 [info] Locator PipEnv took 9.304µs
+2025-11-04 18:19:28.797 [info] Locator Poetry took 4.674479ms
+2025-11-04 18:19:28.797 [info] Locator PyEnv took 193.979µs
+2025-11-04 18:19:28.798 [info] Locator Venv took 76.547µs
+2025-11-04 18:19:28.798 [info] Locator VirtualEnv took 77.889µs
+2025-11-04 18:19:28.799 [info] Locator VirtualEnvWrapper took 18.272µs
+2025-11-04 18:19:28.799 [info] Locator GlobalVirtualEnvs took 30.221µs
+2025-11-04 18:19:28.799 [info] Locator Locators took 73.493305ms
+2025-11-04 18:19:28.799 [info] Locator Path took 31.195381ms
+2025-11-04 18:19:28.800 [info] Locator Workspaces took 480ns
+2025-11-04 18:19:28.801 [info] Refresh completed in 89ms
+2025-11-04 18:19:28.805 [info] Resolved /bin/python3
+2025-11-04 18:19:28.808 [info] Resolved /bin/python3.8
+2025-11-04 18:19:29.212 [info] Resolved /usr/bin/python3
+2025-11-04 18:19:29.213 [info] Resolved /usr/bin/python3.8
